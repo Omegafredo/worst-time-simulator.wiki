@@ -65,7 +65,7 @@ Creates a vertical bone
 * Speed 
 * Color
 
-### BoneA ###
+### BoneA* ###
 Creates a bone that can be shot in any direction
 
 * XPosition
@@ -223,7 +223,7 @@ RECOMMENDATION: Only show short text
 
 * Text
 
-### Dodge ###
+### Dodge* ###
 Make sans dodge in a direction
 Notice: This works on the sin and cos math variables so if sans moves really wonky try changing the speed and the position a bit
 
