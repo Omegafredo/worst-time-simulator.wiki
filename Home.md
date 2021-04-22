@@ -6,3 +6,6 @@ Making attacks a csv file is pretty simple.
 1. The first colum indicates the delay in seconds relative to when the last function was done.
 2. The second colum defines the function name.
 3. Additional colums define the arguments of the function
+
+* [Explanations](https://github.com/Omegafredo/worst-time-simulator/wiki/Explanations)  
+* [Functions](https://github.com/Omegafredo/worst-time-simulator/wiki/Functions)
