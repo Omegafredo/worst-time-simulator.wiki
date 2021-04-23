@@ -3,7 +3,7 @@ Some attacks needs to jump to other lines for them to work.
 There are commands to provide this functionality.
 
 ### Labels ###
-You can create a label instead of calling a function by putting the desired label name in column 2 and prefixing it with ":". The label will allow you to peform jumps to this line by using the label name instead of the absolute line number. You can see an example of this [here](Examples/Labels.csv).
+You can create a label instead of calling a function by putting the desired label name in column 2 and prefixing it with ":". The label will allow you to peform jumps to this line by using the label name instead of the absolute line number.
 
 Note that the time delay in column 1 is still respected on labels.
 
