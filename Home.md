@@ -7,5 +7,6 @@ Making attacks a csv file is pretty simple.
 2. The second colum defines the function name.
 3. Additional colums define the arguments of the function
 
-* [Explanations](https://github.com/Omegafredo/worst-time-simulator/wiki/Explanations)  
 * [Functions](https://github.com/Omegafredo/worst-time-simulator/wiki/Functions)
+* [Explanations](https://github.com/Omegafredo/worst-time-simulator/wiki/Explanations)
+* [Advanced](https://github.com/Omegafredo/worst-time-simulator/wiki/Advanced)
