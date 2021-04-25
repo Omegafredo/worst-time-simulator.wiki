@@ -19,6 +19,22 @@ Play music.
 
 * MusicName
 
+### HeartMode ###
+Changes the behavior of the heart. 0 is for red, 1 is for blue.
+
+* Mode
+
+### HeartTeleport ###
+Instantly moves the heart to a given position
+
+* X
+* Y
+
+### HeartMaxFallSpeed ###
+Sets the max fall speed. Useful for varying speeds of the slam attack
+
+* MaxSpeed
+
 ### TLPause ###
 Pause the timeline
 
@@ -146,22 +162,6 @@ Creates many platforms
 * Speed
 * Count
 * Spacing
-
-### HeartMode ###
-Changes the behavior of the heart. 0 is for red, 1 is for blue.
-
-* Mode
-
-### HeartTeleport ###
-Instantly moves the heart to a given position
-
-* X
-* Y
-
-### HeartMaxFallSpeed ###
-Sets the max fall speed. Useful for varying speeds of the slam attack
-
-* MaxSpeed
 
 ### SansSlam ###
 Slams the heart againist the combat zone
