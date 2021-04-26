@@ -14,6 +14,11 @@ Flips the screen in a direction (Left, Right and Up). "None" for normal. "Custom
 
 * Direction 
 
+### Cosmetics* ###
+You can do cosmetic things with this.
+
+* "Music" to disable the music, "Phase2" to makes sans have the phase 2 sprites and makes the screen glitchy.
+
 ### Sound ###
 Play any of the sounds (e.g. "Flash")
 
