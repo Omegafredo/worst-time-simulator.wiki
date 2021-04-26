@@ -9,6 +9,11 @@ If there is a * at the end of a function's name, then it can't be used in [Bad T
 Show or remove black screen. Also removes projectiles from the screen
 * BooleanEnabled
 
+### ScreenFlip* ###
+Flips the screen in a direction (Left, Right and Up). "None" for normal. "Custom" for a direction thats in an angle.
+
+* Direction 
+
 ### Sound ###
 Play any of the sounds (e.g. "Flash")
 
