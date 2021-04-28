@@ -105,6 +105,7 @@ Creates many horizontal bones
 * Speed
 * Count
 * Spacing
+* Color*
 
 ### BoneVRepeat ###
 Creates many vertical bones
@@ -116,6 +117,7 @@ Creates many vertical bones
 * Speed
 * Count
 * Spacing
+* Color*
 
 ### SineBones ###
 > Created out of laziness, probably shouldn't use.
