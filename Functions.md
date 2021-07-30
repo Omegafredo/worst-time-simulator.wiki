@@ -195,12 +195,12 @@ Show one of the full body animations (HandUp, HandDown, HandLeft, HandRight)
 * AnimationName
 
 ### SansTorso ###
-Show one of the torso animations (Default, Shrug, HandRight, GoneMad)
+Show one of the torso animations (Default, Shrug, HandRight, GoneMad*)
 
 * AnimationName
 
 ### Sans Head ###
-Show one of the head animations (Default, LookLeft, Wink, ClosedEyes, NoEyes, BlueEye, Tired1, Tired2, GoneMad*, NoCare*, Shock*)
+Show one of the head animations (Default, LookLeft, Wink, ClosedEyes, NoEyes, BlueEye, Tired1, Tired2, GoneMad*, GoneMadOrangeEye*, NoCare*, Shock*)
 
 * AnimationName
 
