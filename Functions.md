@@ -232,7 +232,6 @@ RECOMMENDATION: Only show short text
 
 ### Dodge* ###
 Make sans dodge in a direction
-Notice: This works on the sin and cos math variables so if sans moves really wonky try changing the speed and the position a bit
 
 * XPosition to dodge to
 * Speed
