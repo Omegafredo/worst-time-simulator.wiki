@@ -1,9 +1,9 @@
 # Line Jumps #
-Some attacks needs to jump to other lines for them to work.
+Some attacks need to jump to other lines for them to work.
 There are commands to provide this functionality.
 
 ### Labels ###
-You can create a label instead of calling a function by putting the desired label name in column 2 and prefixing it with ":". The label will allow you to peform jumps to this line by using the label name instead of the absolute line number.
+You can create a label instead of calling a function by putting the desired label name in column 2 and prefixing it with ":". The label will allow you to perform jumps to this line by using the label name instead of the absolute line number.
 
 Note that the time delay in column 1 is still respected on labels.
 
@@ -12,7 +12,7 @@ Jump to a specific line on the attack
 * AbsoluteLineNumber
 
 ### JMPREL (Jump relative) ###
-Jump to a line number relative to the current one. Positive numbers jump forward, and negative numbers jump backward
+Jump to a line number relative to the current one. Positive numbers jump forward, and negative numbers jump backwards
 * RelativeLineNumber
 
 ### JMPZ (Jump zero) ###
@@ -144,6 +144,7 @@ Calculates the cosine function for an angle in degrees and stores the result in 
 ### ANGLE ###
 Calculates an angle from point 1 to point 2
 
+* VariableName
 * Point1X
 * Point1Y
 * Point2X
