@@ -11,10 +11,6 @@ Note that the time delay in column 1 is still respected on labels.
 Jump to a specific line on the attack
 * AbsoluteLineNumber
 
-### JMPREL (Jump relative) ###
-Jump to a line number relative to the current one. Positive numbers jump forward, and negative numbers jump backwards
-* RelativeLineNumber
-
 ### JMPZ (Jump zero) ###
 Jump to a line if the test value is 0
 * AbsoluteLineNumber
@@ -59,6 +55,56 @@ Jump to a line if the first test value is less than the second test value
 
 ### JMPG (Jump if not greater) ###
 Jump to a line if the first test value is less than the second test value
+* AbsoluteLineNumber
+* TestValue1
+* TestValue2
+
+### JMPREL (Jump relative) ###
+Jump to a line number relative to the current one. Positive numbers jump forward, and negative numbers jump backwards
+* RelativeLineNumber
+
+### JMPRELZ (Jump relative zero) ###
+Jump to a relative line number if the test value was zero
+* RelativeLineNumber
+* TestValue
+
+### JMPRELNZ (Jump relative not zero) ###
+Jump to a relative line number if the test value was not zero
+* RelativeLineNumber
+* TestValue
+
+### JMPRELE (Jump relative equal) ###
+Jump to a relative line number if the test values are equal
+* RelativeLineNumber
+* TestValue
+* TestValue2
+
+### JMPRELNE (Jump relative not equal) ###
+Jump to a relative line if the test values are not equal
+* RelativeLineNumber
+* TestValue
+* TestValue2
+
+### JMPRELL (Jump relative if less) ###
+Jump to a relative line number if the first test value is less than the second test value
+* AbsoluteLineNumber
+* TestValue1
+* TestValue2
+
+### JMPRELNL (Jump relative if not less) ###
+Jump to a relative line number if the first test value is not less than the second test value
+* AbsoluteLineNumber
+* TestValue1
+* TestValue2
+
+### JMPRELG (Jump relative if greater) ###
+Jump to a relative line number if the first test value is greater than the second test value
+* AbsoluteLineNumber
+* TestValue1
+* TestValue2
+
+### JMPRELNG (Jump relative if not greater) ###
+Jump to a relative line number if the first test value is not greater than the second test value
 * AbsoluteLineNumber
 * TestValue1
 * TestValue2
