@@ -62,13 +62,13 @@ Stores the soul position in two variables.
 * XHeartVariableName
 * YHeartVariableName
 
-### GetHPCount ###
+### GetHPCount* ###
 Stores the health in two variables.
 
 * HPVariableName
 * KRVariableName
 
-### HPChange ###
+### HPChange* ###
 Sets the HP and KR values.
 
 * Health
