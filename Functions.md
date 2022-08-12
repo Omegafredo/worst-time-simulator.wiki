@@ -68,13 +68,13 @@ Stores the health in two variables.
 * HPVariableName
 * KRVariableName
 
-***
-
 ### HPChange ###
 Sets the HP and KR values.
 
 * Health
 * Karma
+
+***
 
 # Attack Functions
 
