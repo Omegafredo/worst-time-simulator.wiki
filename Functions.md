@@ -57,12 +57,24 @@ This must be called, or the attack will never end.
 * NO ARGUMENTS
 
 ### GetHeartPos ###
-Stores the soul position in two variables
+Stores the soul position in two variables.
 
 * XHeartVariableName
 * YHeartVariableName
 
+### GetHPCount ###
+Stores the health in two variables.
+
+* HPVariableName
+* KRVariableName
+
 ***
+
+### HPChange ###
+Sets the HP and KR values.
+
+* Health
+* Karma
 
 # Attack Functions
 
