@@ -74,6 +74,15 @@ Sets the HP and KR values.
 * Health
 * Karma
 
+### Warning* ###
+Creates a warning for a set amount of time.
+
+* XPosition
+* YPosition
+* Scale
+* Duration
+* Color
+
 ***
 
 # Attack Functions
