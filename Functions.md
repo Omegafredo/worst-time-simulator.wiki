@@ -13,6 +13,7 @@ Show or remove black screen. Also removes projectiles from the screen
 Flips the screen in a direction (Left, Right and Up). "None" for normal. "Custom" for a direction thats in an angle.
 
 * Direction 
+* Custom direction if Custom was selected
 
 ### Sound ###
 Play any of the sounds (e.g. "Flash")
