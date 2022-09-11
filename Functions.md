@@ -169,6 +169,7 @@ Creates a Gaster Blaster, moves it into position, and fires
 * EndAngle
 * SpinTime
 * BlastTime
+* Color*
 
 ### Platform ###
 Creates a platform. BooleanReverse make it change direction
