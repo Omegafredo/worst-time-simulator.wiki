@@ -114,7 +114,7 @@ Creates a bone that can be shot in any direction
 * XPosition
 * YPosition
 * Angle
-* Delay (wait time before it fires)
+* Delay (wait time before it fires) set this to -1 to fire instantly.
 * Speed
 
 ### BoneHRepeat ###
