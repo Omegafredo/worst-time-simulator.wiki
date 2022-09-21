@@ -278,7 +278,7 @@ Generally¸ FinishAction is TLResume by default
 * BottomPosition
 * FinishAction
 
-### CombatZoneResizeAuto ###
+### CombatZoneResizeInstant ###
 Instantly resize the combat zone
 
 * LeftPosition
