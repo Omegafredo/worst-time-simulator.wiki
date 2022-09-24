@@ -223,7 +223,7 @@ Show one of the torso animations (Default, Shrug, HandRight, GoneMad*)
 * AnimationName
 
 ### Sans Head ###
-Show one of the head animations (Default, LookLeft, Wink, ClosedEyes, NoEyes, BlueEye, Tired1, Tired2, Tired3*, GoneMad*, GoneMadOrangeEye*, NoCare*, Shock*)
+Show one of the head animations (Default, LookLeft, Wink, ClosedEyes, NoEyes, BlueEye, Tired1, Tired2, GoneMad*, GoneMadOrangeEye*, NoCare*, Shock*)
 
 * AnimationName
 
