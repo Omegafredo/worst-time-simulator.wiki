@@ -282,7 +282,7 @@ Modifies an attack to behave differently
 Example: 0,ModifyAttack,BoneA,Test,90,5,1,Test2
 
 ### GetAttack* ###
-Sets values of a specified attack into variables
+Sets variables to the values of a specific attack
 
 * BoneA/BoneH/BoneV:
 
