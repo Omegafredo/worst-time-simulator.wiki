@@ -102,6 +102,7 @@ Creates a horizontal bone
 * Direction
 * Speed
 * Color
+* NameID*
 
 ### BoneV ###
 Creates a vertical bone
@@ -112,6 +113,7 @@ Creates a vertical bone
 * Direction
 * Speed 
 * Color
+* NameID*
 
 ### VisibleBoneH* ###
 Creates a horizontal bone that is visible outside of the combat zone
