@@ -21,7 +21,7 @@ Play any of the sounds (e.g. "Flash")
 * SoundName
 
 ### Music ###
-Play music.
+Play music
 
 * MusicName
 
@@ -52,31 +52,36 @@ Resume the timeline. Useful when "scheduled" by some other action (like CombatZo
 * NO ARGUMENTS
 
 ### EndAttack ###
-Ends the attack allowing the game to continue.
-This must be called, or the attack will never end.
+Ends the attack allowing the game to continue
+This must be called, or the attack will never end
 
 * NO ARGUMENTS
 
 ### GetHeartPos ###
-Stores the soul position in two variables.
+Stores the soul position in two variables
 
 * XHeartVariableName
 * YHeartVariableName
 
 ### GetHPCount* ###
-Stores the health in two variables.
+Stores the health in two variables
 
 * HPVariableName
 * KRVariableName
 
 ### HPChange* ###
-Sets the HP and KR values.
+Sets the HP and KR values
 
 * Health
 * Karma
 
+### MaxHP* ###
+Sets the MaxHP to a specified value
+
+* MaxHP
+
 ### Warning* ###
-Creates a warning for a set amount of time.
+Creates a warning for a set amount of time
 
 * XPosition
 * YPosition
@@ -108,6 +113,26 @@ Creates a vertical bone
 * Speed 
 * Color
 
+### VisibleBoneH* ###
+Creates a horizontal bone that is visible outside of the combat zone
+
+* XPosition
+* YPosition
+* Width
+* Direction
+* Speed
+* Color
+
+### VisibleBoneV* ###
+Creates a vertical bone that is visible outside of the combat zone
+
+* XPosition
+* YPosition
+* Height
+* Direction
+* Speed 
+* Color
+
 ### BoneA* ###
 Creates a bone that can be shot in any direction
 
@@ -116,6 +141,8 @@ Creates a bone that can be shot in any direction
 * Angle
 * Delay (wait time before it fires) set this to -1 to fire instantly.
 * Speed
+* Color
+* NameID
 
 ### BoneHRepeat ###
 Creates many horizontal bones
@@ -131,6 +158,30 @@ Creates many horizontal bones
 
 ### BoneVRepeat ###
 Creates many vertical bones
+
+* StartX
+* StartY
+* Height
+* Direction
+* Speed
+* Count
+* Spacing
+* Color*
+
+### VisibleBoneHRepeat ###
+Creates many horizontal bones that are visible outside of the combat zone
+
+* StartX
+* StartY
+* Width
+* Direction
+* Speed
+* Count
+* Spacing
+* Color*
+
+### VisibleBoneVRepeat ###
+Creates many vertical bones that are visible outside of the combat zone
 
 * StartX
 * StartY
@@ -158,6 +209,7 @@ Wall of bones pops out of the side of the combat zone
 * Distance
 * WarnTime
 * StayTime
+* Color*
 
 ### GasterBlaster ###
 Creates a Gaster Blaster, moves it into position, and fires
@@ -171,6 +223,7 @@ Creates a Gaster Blaster, moves it into position, and fires
 * SpinTime
 * BlastTime
 * Color*
+* NameID*
 
 ### Platform ###
 Creates a platform. BooleanReverse make it change direction
@@ -181,6 +234,8 @@ Creates a platform. BooleanReverse make it change direction
 * Direction
 * Speed
 * BooleanReverse
+* Color*
+* NameID*
 
 ### PlatformRepeat ###
 Creates many platforms
@@ -192,6 +247,7 @@ Creates many platforms
 * Speed
 * Count
 * Spacing
+* Color*
 
 ### SansSlam ###
 Slams the heart againist the combat zone
@@ -203,7 +259,56 @@ Enables/disables slam damage
 
 * BooleanEnabled 
 
-***
+### ModifyAttack* ###
+Modifies an attack to behave differently
+
+* BoneV/BoneH/BoneA:
+
+   * NameID
+   * Direction
+   * Speed
+   * Color
+   * NewNameID
+
+* Platform:
+
+   * NameID
+   * Direction
+   * Speed
+   * Color
+   * BooleanReverse
+   * NewNameID
+
+Example: 0,ModifyAttack,BoneA,Test,90,5,1,Test2
+
+### GetAttack* ###
+Sets values of a specified attack into variables
+
+* BoneA/BoneH/BoneV:
+
+   * NameID
+   * X Coordinate
+   * Y Coordinate
+   * Direction
+   * Speed
+   * Color
+
+* Gaster Blaster:
+
+   * NameID
+   * X Coordinate
+   * Y Coordinate
+   * Angle
+   * Color
+
+* Platform:
+
+   * NameID
+   * X Coordinate
+   * Y Coordinate
+   * Direction
+   * Color
+   * ReverseBoolean
 
 # Sans behaviors #
 
