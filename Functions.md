@@ -310,6 +310,8 @@ Sets variables to the values of a specific attack
    * Color
    * ReverseBoolean
 
+Example: 0,GetAttack,BoneA,Test,BoneX,BoneY,Direction,Speed,Color
+
 # Sans behaviors #
 
 ### SansAnimation ###
